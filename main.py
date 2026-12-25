@@ -1,16 +1,9 @@
-import xml.dom.expatbuilder
-from asyncio import print_call_graph
 from unittest.mock import inplace
-from zoneinfo import reset_tzpath
-
-from pyexpat.errors import XML_ERROR_XML_DECL
 from sklearn.linear_model import LogisticRegression
-from PIL.ImageOps import scale, exif_transpose, SupportsGetMesh
 from sklearn.metrics import confusion_matrix, accuracy_score
 from sklearn.preprocessing import StandardScaler
 import pandas as pd
-import seaborn as sns
-import matplotlib.pyplot as plt
+
 train = pd.read_csv("train.csv")
 test = pd.read_csv("test.csv")
 # sns.countplot(
